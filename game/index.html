@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Cranes: Twin Tea Gardens — spot the difference</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #101812; height: 100%; }
+  body { display: block; }
+  #wrap { width: min(1280px, 100vw); margin: 0 auto; }
+  canvas#game { display: block; width: 100%; height: auto; background: #16211a; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,.55); }
+  #help { color: #b9cdbd; font: 13px/1.5 system-ui, sans-serif; text-align: center; padding: 8px 4px 14px; }
+  #help b { color: #eef6ee; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Paper Cranes Twin Tea Gardens spot the difference game"></canvas>
+  <div id="help">Click either garden to mark a difference. <b>Arrows/WASD</b> move cursor, <b>Enter</b> mark, <b>Tab</b> switch garden, <b>H</b> hint, hold <b>Z</b> magnifier, <b>P</b> pause, <b>R</b> restart, <b>M</b> mute, <b>L</b> gardens, <b>1–5</b> pick a garden.</div>
+  <div id="ledger-strip" style="color:#8fae96;font:13px system-ui,sans-serif;text-align:center;padding-bottom:12px">Difference Ledger: 46 differences · 7 types · 5 gardens — every total on screen is recomputed from the game's own tables.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
